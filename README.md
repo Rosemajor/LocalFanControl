@@ -6,7 +6,7 @@ Windows 桌面软件（C# / WinForms，.NET Framework 4.8，x64）：根据可�
 
 > 本项目只开源并维护 Windows 版本。Linux 端脚本不属于本项目范围。
 
-![主界面](assets/screenshot.png)
+![主界面](assets/screenshots/01-overview.png)
 
 ## 功能
 
@@ -18,6 +18,22 @@ Windows 桌面软件（C# / WinForms，.NET Framework 4.8，x64）：根据可�
 - **安全参数**：降温滞回、刷新间隔、传感器失败/启动时的安全占空比；温度读取失败时保持安全占空比。
 - **开机自启**：写入当前用户 `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`，可选开机自启后自动开始温控；最小化时收起到系统托盘，关闭窗口时恢复 BIOS 并退出。
 - **本地 MCP**：HTTP 仅监听 `127.0.0.1`（默认 `18765`），另有 `--mcp` stdio 桥接，提供 13 个工具供 AI 客户端查询和控制。
+
+## 界面预览
+
+以下截图使用模拟演示数据，不涉及真实机器读数。
+
+### 监控总览
+
+![监控总览](assets/screenshots/01-overview.png)
+
+### 温度曲线温控运行中
+
+![温度曲线温控](assets/screenshots/02-curve-control.png)
+
+### 风扇测试运行中
+
+![风扇测试](assets/screenshots/03-fan-test.png)
 
 ## 安全边界（重要）
 
