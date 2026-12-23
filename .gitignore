@@ -1,0 +1,26 @@
+# .NET / Visual Studio
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# build / runtime outputs
+build/
+logs/
+*.log
+dist/LocalFanControl/logs/
+dist/LocalFanControl/*.pdb
+dist/LocalFanControl/HardwareSmoke.*
+release/logs/
+release/*.pdb
+
+# local scratch / probing artifacts
+inspect_hardware.ps1
+tools/*
+!tools/LibreHardwareMonitor/
+tools/LibreHardwareMonitor/*.pdb
+
+# Python
+__pycache__/
+*.pyc

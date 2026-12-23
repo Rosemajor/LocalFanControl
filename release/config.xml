@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<config>
+  <version>2</version>
+  <curve>30:30 45:40 55:50 65:70 75:90 85:100</curve>
+  <hysteresis>3</hysteresis>
+  <intervalSeconds>2</intervalSeconds>
+  <failsafeDuty>70</failsafeDuty>
+  <autoStart>0</autoStart>
+  <autoControl>0</autoControl>
+  <temperatureSource>/gpu-nvidia/0/temperature/0</temperatureSource>
+  <controlMode>curve</controlMode>
+  <fixedDuty>50</fixedDuty>
+  <enabledChannels>0,2,3</enabledChannels>
+  <mcpEnabled>1</mcpEnabled>
+  <mcpPort>18765</mcpPort>
+</config>

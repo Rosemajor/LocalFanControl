@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>LocalFanControl</RootNamespace>
+    <AssemblyName>LocalFanControl</AssemblyName>
+    <Version>1.3.0</Version>
+    <FileVersion>1.3.0</FileVersion>
+    <Product>本机机箱风扇控制</Product>
+    <Description>多风扇识别与测试、可选温度源与温控策略、本地 MCP 服务的 Windows 机箱风扇控制软件</Description>
+    <ApplicationIcon>..\assets\fan.ico</ApplicationIcon>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="LibreHardwareMonitorLib">
+      <HintPath>..\tools\LibreHardwareMonitor\LibreHardwareMonitorLib.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Web.Extensions" />
+  </ItemGroup>
+</Project>
